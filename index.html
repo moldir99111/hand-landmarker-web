@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Бизнес Квест: Сөзді тап</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Сөзді тап!</h1>
+        <div class="interactive-area">
+            <img src="business_img.jpg" alt="Бизнес суреті" id="background-img">
+            <div class="word-overlay">КӘСІПКЕР</div>
+            <canvas id="scratch-canvas"></canvas>
+            <video id="webcam" autoplay playsinline muted></video>
+        </div>
+        <p>Камераға сұқ саусағыңызды көрсетіп, оны "жыбырлатыңыз" (сызыңыз)</p>
+        <div class="status" id="status-text">Камера қосылуда...</div>
+    </div>
+    <script src="script.js" type="module"></script>
+</body>
+</html>
